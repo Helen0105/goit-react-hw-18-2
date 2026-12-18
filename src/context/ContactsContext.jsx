@@ -4,6 +4,8 @@ export const ContactsContext = createContext();
 
 export const ContactsProvider = ({ children }) => {
 
+  const [filter, setFilter] = useState("");
+
 const [contacts, setContacts] = useState( () => {
     const savedContacts = localStorage.getItem('contacts')
 
@@ -42,7 +44,7 @@ const handleDelete = (contactId) => {
 };
 
   return (
-    <ContactsContext.Provider value={{contacts, addContact, handleDelete}}>
+    <ContactsContext.Provider value={{contacts, addContact, handleDelete, filter, setFilter}}>
       {children}
     </ContactsContext.Provider>
   );

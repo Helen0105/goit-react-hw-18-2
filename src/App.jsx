@@ -6,13 +6,13 @@ import ContactList from "./components/ContactList";
 import Filter from "./components/Filter";
 
 function App() {
-  const { contacts } = useContext(ContactsContext);
+  const { contacts, filter, setFilter } = useContext(ContactsContext);
 
   // const [name, setName] = useState("");
 
   // const [number, setNumber] = useState("");
 
-  const [filter, setFilter] = useState("");
+
 
   // const handleNameChange = (event) => {
   //   setName(event.target.value);
